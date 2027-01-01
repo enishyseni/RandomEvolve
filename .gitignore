@@ -1,0 +1,10 @@
+# generated environment and models (can be many GB)
+.venv/
+__pycache__/
+.DS_Store
+*.safetensors
+*.safetensors.index.json
+tiny/
+mid/
+big/
+random_model/
